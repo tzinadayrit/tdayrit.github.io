@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tzina N. Dayrit | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background: #f4f4f4;
+}
+
+header {
+  text-align: center;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+</head>
+<body>
+
+  <header>
+    <h1>Nelliesa N. Dayrit</h1>
+    <p>BS Computer Science Student</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science student interested in system development,
+      web applications, and problem-solving.
+    </p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <ul>
+      <li>Pet Management System</li>
+      <li>Reserve Éclair Restaurant System</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>GitHub: github.com/yourusername</p>
+  </section>
+
+</body>
+</html>
